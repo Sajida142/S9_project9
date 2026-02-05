@@ -1,0 +1,15 @@
+Prject1) Create a sample react project and run the project
+
+Project2)  Fetch the value from the user and process the value
+           Ex: login userid and password 
+           if password== admin123 --- display the success message
+
+Project3) Create multiple pages and navigate to another page
+Project3a) Create multiple pages and navigate to another page using button
+
+Project4) Pass the value from one page to another page
+
+Project5) 4 pages - Pass the value from each page to the next and 
+          atlast display the value in the Last page
+         
+Project6) UI design with AI support
